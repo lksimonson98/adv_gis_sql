@@ -1,3 +1,4 @@
+CREATE OR REPLACE VIEW student.v_parcels_final AS
 SELECT
 	defaultdb.enterprise.parcels_core.pin,
 	defaultdb.enterprise.parcels_core.acres_poly,
@@ -11,4 +12,4 @@ LEFT JOIN
 	defaultdb.enterprise.parcel_sales
 ON defaultdb.enterprise.parcel_sales.pin = defaultdb.enterprise.parcels_core.pin
 WHERE 
-	defaultdb.enterprise.parcel_sales.sale_value > 300000 AND defaultdb.enterprise.parcels_core.year_built > 1990
+	defaultdb.enterprise.parcel_sales.sale_value > 300000 AND defaultdb.enterprise.parcels_core.year_built > 1990;
